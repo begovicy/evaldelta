@@ -1,24 +1,48 @@
 # evaldelta
 
-**Compare two AI models or system versions on matched evaluation cases.**
+A dependency-free Python library and CLI for comparing model or system versions using matched evaluation scores. Supports independent cases and nested evaluation designs (for example, several prompts per task or several questions per document).
 
-A dependency-free Python CLI for paired score analysis: baseline and candidate means, mean difference, wins/ties/losses, and a seeded percentile bootstrap interval. Supports any precomputed numerical score in [0, 1]. No API keys or model calls required.
+## Usage
+
+Python 3.10+.
 
 ```sh
 python evaldelta.py examples/scores.json --samples 10000 --seed 42
+python evaldelta.py examples/clustered-scores.json --clustered --weighting case
+python evaldelta.py examples/clustered-scores.json --clustered --weighting cluster
 python -m unittest -v
 ```
 
-Input is an array of paired cases, each with a unique string ID and two scores:
+Each input row requires a unique string id and two finite scores between 0 and 1. Cluster mode also requires a nonempty string cluster identifier.
 
 ```json
-[{"id":"case-1","baseline":0,"candidate":1},{"id":"case-2","baseline":1,"candidate":1}]
+[
+  {"id":"prompt-1","baseline":0.2,"candidate":0.6,"cluster":"task-1"},
+  {"id":"prompt-2","baseline":0.8,"candidate":0.6,"cluster":"task-2"}
+]
 ```
 
-The interval resamples paired case differences with replacement. Defaults to 95% confidence and 10,000 samples. Output is JSON; exit code 0 indicates valid analysis and 2 indicates input errors. A computational guard caps total bootstrap draws at 20 million.
+## Statistical design
 
-## Interpretation
+The effect is the candidate score minus its matched baseline score. Default mode resamples cases. Cluster mode samples entire clusters with replacement, preserving within-cluster dependence and matched pairs. Select the weighting explicitly for your scientific question:
 
-Positive mean delta favors the candidate if higher scores are better. The percentile interval assumes the cases are representative and approximately independent. It can be misleading for small samples, clustered or duplicated cases, or metrics with rare outcomes. It is not a hypothesis test, a guarantee of superiority, or a substitute for domain-specific evaluation. Scores must be produced and validated separately. The example data are synthetic.
+| Weighting | Target statistic |
+| --- | --- |
+| case (default) | Pooled mean difference across individual cases; larger clusters receive more weight. |
+| cluster | Mean of cluster-level mean differences; every cluster has equal weight. |
 
-MIT licensed. Contributions welcome.
+The selected statistic is recomputed for each bootstrap draw. With unequal cluster sizes, these estimands can differ. The output includes descriptive row-level win/tie/loss counts, a percentile interval, number and sizes of sampling units, seed, and a SHA-256 digest of normalized sorted input. The digest is not a signature. Results are deterministic for a fixed Python implementation, input and seed. An optional gate returns exit code 1 when the lower interval bound is below a predeclared threshold.
+
+```sh
+python evaldelta.py examples/scores.json --fail-below -0.02
+```
+
+Exit codes: 0 valid report (and gate passed, if enabled), 1 gate failed, 2 invalid input. The CLI prints JSON even when the gate fails.
+
+## Limits
+
+Resampling units must be approximately independent and representative of the target population. Very few clusters, dependence across clusters, skewness, informative cluster sizes and selection bias can make intervals unreliable. The fewer-than-30-unit warning is a heuristic, not a statistical guarantee. This is not a formal superiority test, multiple-comparison correction, or safety certification. Choose the metric, grouping and gate before inspecting results. Example data are synthetic. Tests validate implementation behavior, not inferential coverage in every setting.
+
+Methodological reference: [Using Cluster Bootstrapping to Analyze Nested Data With a Few Clusters](https://pmc.ncbi.nlm.nih.gov/articles/PMC5965657/). This project implements a simple paired percentile bootstrap; it does not reproduce all methods in that article.
+
+MIT license.
