@@ -1,0 +1,32 @@
+$ python evaldelta.py examples/scores.json --samples 10000 --seed 42
+{
+  "version": "0.2.0",
+  "n": 4,
+  "input_sha256": "2a30b82cfff99675658f5b955c58e7a5dd6ba0cebe4b5d602f76c0eae66a898c",
+  "baseline_mean": 0.5,
+  "candidate_mean": 0.75,
+  "mean_delta": 0.25,
+  "wins": 2,
+  "ties": 1,
+  "losses": 1,
+  "resampling": {
+    "unit": "case",
+    "units": 4,
+    "weighting": "case",
+    "min_unit_size": 1,
+    "max_unit_size": 1
+  },
+  "interval": {
+    "method": "paired percentile bootstrap",
+    "confidence": 0.95,
+    "lower": -0.5,
+    "upper": 1.0,
+    "samples": 10000,
+    "seed": 42
+  },
+  "warnings": [
+    "Fewer than 30 independent units: percentile intervals may be unstable; this threshold is a heuristic, not a validity test."
+  ]
+}
+
+Exit code: 0
