@@ -46,3 +46,7 @@ Resampling units must be approximately independent and representative of the tar
 Methodological reference: [Using Cluster Bootstrapping to Analyze Nested Data With a Few Clusters](https://pmc.ncbi.nlm.nih.gov/articles/PMC5965657/). This project implements a simple paired percentile bootstrap; it does not reproduce all methods in that article.
 
 MIT license.
+
+## Source and security
+
+The source code, tests and MIT license are publicly available in this repository. No separate executable installer is required for the documented source-based workflow. Review [SECURITY.md](SECURITY.md) for the program's access and security limitations. Run the test suite locally before use; independent security review has not been established.
