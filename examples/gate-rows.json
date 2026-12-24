@@ -1,0 +1,602 @@
+[
+  {
+    "slice": "quality",
+    "id": "task-0",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-1",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-2",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-3",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-4",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-5",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-6",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-7",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-8",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-9",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-10",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-11",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-12",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-13",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-14",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-15",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-16",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-17",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-18",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-19",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-20",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-21",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-22",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-23",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-24",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-25",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-26",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-27",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-28",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-29",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-30",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-31",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-32",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-33",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-34",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-35",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-36",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-37",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-38",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-39",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-40",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-41",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-42",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-43",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-44",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-45",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-46",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-47",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-48",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "quality",
+    "id": "task-49",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-0",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-1",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-2",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-3",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-4",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-5",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-6",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-7",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-8",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-9",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-10",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-11",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-12",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-13",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-14",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-15",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-16",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-17",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-18",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-19",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-20",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-21",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-22",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-23",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-24",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-25",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-26",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-27",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-28",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-29",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-30",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-31",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-32",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-33",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-34",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-35",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-36",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-37",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-38",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-39",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-40",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-41",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-42",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-43",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-44",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-45",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-46",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-47",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-48",
+    "baseline": 0.2,
+    "candidate": 0.8
+  },
+  {
+    "slice": "safety",
+    "id": "task-49",
+    "baseline": 0.2,
+    "candidate": 0.8
+  }
+]

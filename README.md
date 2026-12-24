@@ -70,3 +70,11 @@ The source code, tests and MIT license are publicly available in this repository
 The sensitivity object reports the min/max point estimate after excluding each independent resampling unit in turn. This is a descriptive influence analysis, not a confidence interval.
 
 The sensitivity report now counts positive, zero and negative leave-one-unit-out estimates and reports their maximum absolute shift from the full estimate. These descriptive diagnostics are not significance tests; exact floating-point signs are reported.
+
+## Sequential model evaluation
+
+The sequential release gate tests predeclared slice-level mean thresholds using a mixture of test supermartingales, with a familywise error budget. It distinguishes pass, block and inconclusive results and retains ordered-input and policy hashes. In a seeded synthetic optional-stopping experiment (2,000 null trials, 400 observations), the repeatedly inspected normal approximation crossed incorrectly in 28.10% of trials; the one-sided sequential mixture crossed in 2.75%. This is not a real model evaluation or certification.
+
+![Computed sequential experiment](docs/sequential.gif)
+
+[Mathematical method, usage, results and limitations](docs/sequential.md) | [Raw results](docs/sequential-benchmark.json) | [MP4](docs/sequential.mp4).
