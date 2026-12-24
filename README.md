@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover.png" width="100%" alt="evaldelta research project cover" />
+</p>
+
 # evaldelta
 
 A dependency-free Python library and CLI for comparing model or system versions using matched evaluation scores. Supports independent cases and nested evaluation designs (for example, several prompts per task or several questions per document).
