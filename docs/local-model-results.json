@@ -1,0 +1,352 @@
+{
+  "schema": 1,
+  "runtime": {
+    "version": "0.33.3"
+  },
+  "models": {
+    "qwen2.5-coder:7b": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+    "qwen3-vl:4b-instruct": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318"
+  },
+  "case_sha256": "ab812883f76aeeb1c5ad6dbce96ecbe8a6f8fff8ebcdb96564579ed142b6c691",
+  "options": {
+    "temperature": 0,
+    "seed": 123,
+    "num_predict": 128,
+    "num_ctx": 2048,
+    "format": "json"
+  },
+  "summary": {
+    "qwen2.5-coder:7b": {
+      "n": 12,
+      "exact": 8,
+      "valid_json": 12,
+      "median_wall_seconds": 0.3760457000025781,
+      "median_generation_tokens_per_second": 54.9691199387591,
+      "by_slice": {
+        "arithmetic": {
+          "n": 4,
+          "exact": 1
+        },
+        "data": {
+          "n": 4,
+          "exact": 4
+        },
+        "logic": {
+          "n": 4,
+          "exact": 3
+        }
+      }
+    },
+    "qwen3-vl:4b-instruct": {
+      "n": 12,
+      "exact": 9,
+      "valid_json": 12,
+      "median_wall_seconds": 0.21093439999822294,
+      "median_generation_tokens_per_second": 93.1864184200798,
+      "by_slice": {
+        "arithmetic": {
+          "n": 4,
+          "exact": 2
+        },
+        "data": {
+          "n": 4,
+          "exact": 4
+        },
+        "logic": {
+          "n": 4,
+          "exact": 3
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "model": "qwen2.5-coder:7b",
+      "id": "arith-01",
+      "slice": "arithmetic",
+      "response": "{\n  \"answer\": 386\n}",
+      "wall_seconds": 21.114487899998494,
+      "eval_count": 12,
+      "eval_duration_ns": 204397000,
+      "done_reason": "stop",
+      "valid_json": true,
+      "exact": false
+    },
+    {
+      "model": "qwen2.5-coder:7b",
+      "id": "arith-02",
+      "slice": "arithmetic",
+      "response": "{\n  \"answer\": 67\n}",
+      "wall_seconds": 0.24161150000145426,
+      "eval_count": 11,
+      "eval_duration_ns": 172852000,
+      "done_reason": "stop",
+      "valid_json": true,
+      "exact": false
+    },
+    {
+      "model": "qwen2.5-coder:7b",
+      "id": "arith-03",
+      "slice": "arithmetic",
+      "response": "{\n  \"answer\": 36\n}",
+      "wall_seconds": 0.25864549999823794,
+      "eval_count": 11,
+      "eval_duration_ns": 174508000,
+      "done_reason": "stop",
+      "valid_json": true,
+      "exact": true
+    },
+    {
+      "model": "qwen2.5-coder:7b",
+      "id": "arith-04",
+      "slice": "arithmetic",
+      "response": "{\"answer\": 31}",
+      "wall_seconds": 0.1998872999974992,
+      "eval_count": 8,
+      "eval_duration_ns": 133163999,
+      "done_reason": "stop",
+      "valid_json": true,
+      "exact": false
+    },
+    {
+      "model": "qwen2.5-coder:7b",
+      "id": "data-01",
+      "slice": "data",
+      "response": "{\n  \"ids\": [\"B\", \"C\"]\n}",
+      "wall_seconds": 0.3179900000031921,
+      "eval_count": 13,
+      "eval_duration_ns": 241565000,
+      "done_reason": "stop",
+      "valid_json": true,
+      "exact": true
+    },
+    {
+      "model": "qwen2.5-coder:7b",
+      "id": "data-02",
+      "slice": "data",
+      "response": "{\n  \"values\": [1, 2, 5, 7]\n}",
+      "wall_seconds": 0.43491280000307597,
+      "eval_count": 19,
+      "eval_duration_ns": 368632000,
+      "done_reason": "stop",
+      "valid_json": true,
+      "exact": true
+    },
+    {
+      "model": "qwen2.5-coder:7b",
+      "id": "data-03",
+      "slice": "data",
+      "response": "{\n  \"north\": 7,\n  \"south\": 7,\n  \"west\": 1\n}",
+      "wall_seconds": 0.5512780999997631,
+      "eval_count": 24,
+      "eval_duration_ns": 478329000,
+      "done_reason": "stop",
+      "valid_json": true,
+      "exact": true
+    },
+    {
+      "model": "qwen2.5-coder:7b",
+      "id": "data-04",
+      "slice": "data",
+      "response": "{\n  \"total\": 11,\n  \"nonzero\": 2\n}",
+      "wall_seconds": 0.44165439999778755,
+      "eval_count": 19,
+      "eval_duration_ns": 370852000,
+      "done_reason": "stop",
+      "valid_json": true,
+      "exact": true
+    },
+    {
+      "model": "qwen2.5-coder:7b",
+      "id": "logic-01",
+      "slice": "logic",
+      "response": "{\n  \"order\": [\"D\", \"A\", \"B\", \"C\"]\n}",
+      "wall_seconds": 0.43410140000196407,
+      "eval_count": 19,
+      "eval_duration_ns": 363683000,
+      "done_reason": "stop",
+      "valid_json": true,
+      "exact": true
+    },
+    {
+      "model": "qwen2.5-coder:7b",
+      "id": "logic-02",
+      "slice": "logic",
+      "response": "{\n  \"reachable\": [\"B\", \"C\", \"D\", \"E\"]\n}",
+      "wall_seconds": 0.44163050000497606,
+      "eval_count": 19,
+      "eval_duration_ns": 363979000,
+      "done_reason": "stop",
+      "valid_json": true,
+      "exact": true
+    },
+    {
+      "model": "qwen2.5-coder:7b",
+      "id": "logic-03",
+      "slice": "logic",
+      "response": "{\"answer\": false}",
+      "wall_seconds": 0.18523409999761498,
+      "eval_count": 6,
+      "eval_duration_ns": 106909000,
+      "done_reason": "stop",
+      "valid_json": true,
+      "exact": false
+    },
+    {
+      "model": "qwen2.5-coder:7b",
+      "id": "logic-04",
+      "slice": "logic",
+      "response": "{\"answer\": true}",
+      "wall_seconds": 0.17662799999379786,
+      "eval_count": 6,
+      "eval_duration_ns": 104002000,
+      "done_reason": "stop",
+      "valid_json": true,
+      "exact": true
+    },
+    {
+      "model": "qwen3-vl:4b-instruct",
+      "id": "arith-01",
+      "slice": "arithmetic",
+      "response": "{\"answer\": 372}",
+      "wall_seconds": 7.499352899998485,
+      "eval_count": 9,
+      "eval_duration_ns": 102004000,
+      "done_reason": "stop",
+      "valid_json": true,
+      "exact": true
+    },
+    {
+      "model": "qwen3-vl:4b-instruct",
+      "id": "arith-02",
+      "slice": "arithmetic",
+      "response": "{\"answer\": 77}",
+      "wall_seconds": 0.12026650000188965,
+      "eval_count": 8,
+      "eval_duration_ns": 78085000,
+      "done_reason": "stop",
+      "valid_json": true,
+      "exact": false
+    },
+    {
+      "model": "qwen3-vl:4b-instruct",
+      "id": "arith-03",
+      "slice": "arithmetic",
+      "response": "{\"answer\": 36}",
+      "wall_seconds": 0.12133750000066357,
+      "eval_count": 8,
+      "eval_duration_ns": 78862000,
+      "done_reason": "stop",
+      "valid_json": true,
+      "exact": true
+    },
+    {
+      "model": "qwen3-vl:4b-instruct",
+      "id": "arith-04",
+      "slice": "arithmetic",
+      "response": "{\"answer\": 49}",
+      "wall_seconds": 0.12330270000529708,
+      "eval_count": 8,
+      "eval_duration_ns": 79018000,
+      "done_reason": "stop",
+      "valid_json": true,
+      "exact": false
+    },
+    {
+      "model": "qwen3-vl:4b-instruct",
+      "id": "data-01",
+      "slice": "data",
+      "response": "{\"ids\": [\"B\", \"C\"]}",
+      "wall_seconds": 0.14943610000045737,
+      "eval_count": 10,
+      "eval_duration_ns": 99791000,
+      "done_reason": "stop",
+      "valid_json": true,
+      "exact": true
+    },
+    {
+      "model": "qwen3-vl:4b-instruct",
+      "id": "data-02",
+      "slice": "data",
+      "response": "{\"values\": [1, 2, 5, 7]}",
+      "wall_seconds": 0.2060970999955316,
+      "eval_count": 16,
+      "eval_duration_ns": 161461000,
+      "done_reason": "stop",
+      "valid_json": true,
+      "exact": true
+    },
+    {
+      "model": "qwen3-vl:4b-instruct",
+      "id": "data-03",
+      "slice": "data",
+      "response": "{\"north\": 7, \"south\": 7, \"west\": 1}",
+      "wall_seconds": 0.24074770000152057,
+      "eval_count": 19,
+      "eval_duration_ns": 193599000,
+      "done_reason": "stop",
+      "valid_json": true,
+      "exact": true
+    },
+    {
+      "model": "qwen3-vl:4b-instruct",
+      "id": "data-04",
+      "slice": "data",
+      "response": "{\"total\": 11, \"nonzero\": 2}",
+      "wall_seconds": 0.22099139999772888,
+      "eval_count": 15,
+      "eval_duration_ns": 171958000,
+      "done_reason": "stop",
+      "valid_json": true,
+      "exact": true
+    },
+    {
+      "model": "qwen3-vl:4b-instruct",
+      "id": "logic-01",
+      "slice": "logic",
+      "response": "{\"order\": [\"D\", \"A\", \"B\", \"C\"]}",
+      "wall_seconds": 0.23226409999915631,
+      "eval_count": 16,
+      "eval_duration_ns": 186723000,
+      "done_reason": "stop",
+      "valid_json": true,
+      "exact": true
+    },
+    {
+      "model": "qwen3-vl:4b-instruct",
+      "id": "logic-02",
+      "slice": "logic",
+      "response": "{\"reachable\": [\"B\", \"C\", \"D\", \"E\"]}",
+      "wall_seconds": 0.23536150000290945,
+      "eval_count": 16,
+      "eval_duration_ns": 187960000,
+      "done_reason": "stop",
+      "valid_json": true,
+      "exact": true
+    },
+    {
+      "model": "qwen3-vl:4b-instruct",
+      "id": "logic-03",
+      "slice": "logic",
+      "response": "{\"answer\": false}",
+      "wall_seconds": 0.15451539999776287,
+      "eval_count": 6,
+      "eval_duration_ns": 78093000,
+      "done_reason": "stop",
+      "valid_json": true,
+      "exact": false
+    },
+    {
+      "model": "qwen3-vl:4b-instruct",
+      "id": "logic-04",
+      "slice": "logic",
+      "response": "{\"answer\": true}",
+      "wall_seconds": 0.21577170000091428,
+      "eval_count": 6,
+      "eval_duration_ns": 68815000,
+      "done_reason": "stop",
+      "valid_json": true,
+      "exact": true
+    }
+  ]
+}

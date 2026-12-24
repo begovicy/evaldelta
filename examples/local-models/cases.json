@@ -1,0 +1,119 @@
+[
+  {
+    "id": "arith-01",
+    "slice": "arithmetic",
+    "prompt": "Compute 17*23-19. Return exactly the JSON object {\"answer\": <integer>}.",
+    "expected": {
+      "answer": 372
+    }
+  },
+  {
+    "id": "arith-02",
+    "slice": "arithmetic",
+    "prompt": "A tank contains 84 liters. Remove 25% of the original volume, then add 9 liters. Return {\"answer\": <integer liters>}.",
+    "expected": {
+      "answer": 72
+    }
+  },
+  {
+    "id": "arith-03",
+    "slice": "arithmetic",
+    "prompt": "Find the smallest positive integer divisible by both 12 and 18. Return {\"answer\": <integer>}.",
+    "expected": {
+      "answer": 36
+    }
+  },
+  {
+    "id": "arith-04",
+    "slice": "arithmetic",
+    "prompt": "The sequence starts at 3 and each next term is twice the previous term plus 1. Return {\"answer\": <fifth term as integer>}.",
+    "expected": {
+      "answer": 63
+    }
+  },
+  {
+    "id": "data-01",
+    "slice": "data",
+    "prompt": "Given records [{\"id\":\"A\",\"n\":4},{\"id\":\"B\",\"n\":9},{\"id\":\"C\",\"n\":9},{\"id\":\"D\",\"n\":1}], return {\"ids\": <array of ids with n>=9, sorted ascending>}.",
+    "expected": {
+      "ids": [
+        "B",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "data-02",
+    "slice": "data",
+    "prompt": "Given [5,2,5,1,2,7], remove duplicates and sort ascending. Return {\"values\": <array of integers>}.",
+    "expected": {
+      "values": [
+        1,
+        2,
+        5,
+        7
+      ]
+    }
+  },
+  {
+    "id": "data-03",
+    "slice": "data",
+    "prompt": "For rows [ [\"north\",3], [\"south\",2], [\"north\",4], [\"south\",5], [\"west\",1] ], sum by region. Return an object mapping region names to integer sums, with no other keys.",
+    "expected": {
+      "north": 7,
+      "south": 7,
+      "west": 1
+    }
+  },
+  {
+    "id": "data-04",
+    "slice": "data",
+    "prompt": "From text 'Order K17: 3 units; Order Z04: 8 units; Order P12: 0 units', return {\"total\": <integer>, \"nonzero\": <integer count of orders with positive units>}.",
+    "expected": {
+      "total": 11,
+      "nonzero": 2
+    }
+  },
+  {
+    "id": "logic-01",
+    "slice": "logic",
+    "prompt": "A is before B; C is after B; D is before A. Return {\"order\": <array of the four letters in order>}.",
+    "expected": {
+      "order": [
+        "D",
+        "A",
+        "B",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "logic-02",
+    "slice": "logic",
+    "prompt": "Given edges A->B, B->C, A->D, D->E, return {\"reachable\": <array of nodes reachable from A, excluding A, sorted alphabetically>}.",
+    "expected": {
+      "reachable": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    }
+  },
+  {
+    "id": "logic-03",
+    "slice": "logic",
+    "prompt": "If X implies Y, and Y is false, must X be false? Return {\"answer\": <JSON boolean>}.",
+    "expected": {
+      "answer": true
+    }
+  },
+  {
+    "id": "logic-04",
+    "slice": "logic",
+    "prompt": "Evaluate (true AND false) OR (NOT false). Return {\"answer\": <JSON boolean>}.",
+    "expected": {
+      "answer": true
+    }
+  }
+]

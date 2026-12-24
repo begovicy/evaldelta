@@ -78,3 +78,11 @@ The sequential release gate tests predeclared slice-level mean thresholds using 
 ![Computed sequential experiment](docs/sequential.gif)
 
 [Mathematical method, usage, results and limitations](docs/sequential.md) | [Raw results](docs/sequential-benchmark.json) | [MP4](docs/sequential.mp4).
+
+## Local language-model evaluation
+
+A loopback-only Ollama adapter compares two pinned local models on a fixed JSON contract smoke suite without executing generated code. Raw outputs and timings are recorded. Both models returned 12/12 valid JSON responses, but exact answers were 8/12 and 9/12. The suite is small and descriptive, not a general model ranking.
+
+![Recorded model scorecard](docs/local-models.gif)
+
+[Method and limitations](docs/local-models.md) | [Evidence](docs/local-model-results.json) | [MP4](docs/local-models.mp4)
