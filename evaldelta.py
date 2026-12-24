@@ -88,6 +88,12 @@ def evaluate(rows, samples=10000, seed=42, confidence=0.95, *, clustered=False, 
         baseline_mean=statistics.fmean(a)
         candidate_mean=statistics.fmean(b)
         mean_delta=statistics.fmean(delta)
+    # Leave one independent unit out; a descriptive influence diagnostic, not a CI.
+    parts=[(total/n,1) if weighting=="cluster" else (total,n) for total,n in units]
+    total=math.fsum(v for v,_ in parts)
+    size=sum(n for _,n in parts)
+    loo=[(total-v)/(size-n) for v,n in parts]
+    sensitivity={"units":len(parts),"leave_one_out_min":min(loo),"leave_one_out_max":max(loo)}
     canonical=json.dumps(data,ensure_ascii=True,separators=(",",":"),allow_nan=False)
     warnings=[]
     if len(units)<30:
@@ -101,7 +107,7 @@ def evaluate(rows, samples=10000, seed=42, confidence=0.95, *, clustered=False, 
             "wins":sum(d>0 for d in delta),"ties":sum(d==0 for d in delta),"losses":sum(d<0 for d in delta),
             "resampling":{"unit":"cluster" if clustered else "case","units":len(units),"weighting":weighting,"min_unit_size":min(n for _,n in units),"max_unit_size":max(n for _,n in units)},
             "interval":{"method":"paired cluster percentile bootstrap" if clustered else "paired percentile bootstrap","confidence":confidence,"lower":lower,"upper":upper,"samples":samples,"seed":seed},
-            "warnings":warnings}
+            "sensitivity":sensitivity,"warnings":warnings}
 
 def main(argv=None):
     p=argparse.ArgumentParser(description=__doc__)

@@ -64,3 +64,7 @@ The source code, tests and MIT license are publicly available in this repository
 ## Example output
 
 [Captured CLI output](assets/cli-output.txt) from the documented example. [Reproduction script](https://github.com/begovicy/begovicy/blob/main/tools/capture_cli.py).
+
+### Analysis extension
+
+The sensitivity object reports the min/max point estimate after excluding each independent resampling unit in turn. This is a descriptive influence analysis, not a confidence interval.
