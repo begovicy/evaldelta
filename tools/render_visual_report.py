@@ -71,6 +71,7 @@ def main():
     def result(r):return [('Mean paired difference',f"{r['mean_delta']:+.4f}"),('95% interval',f"[{r['interval']['lower']:+.4f}, {r['interval']['upper']:+.4f}]"),('Independent clusters',r['resampling']['units'])]
     render('Paired evaluation','Two estimands on the same clustered example scores',[
       ('Case weighting',result(a)),('Cluster weighting',result(b)),
-      ('Interpretation',[('Rows',a['n']),('Bootstrap samples',a['interval']['samples']),('Seed',a['interval']['seed']),('Evidence','Synthetic / limited units')])],
+      ('Influence / case weighting',[('Leave-one-out minimum',f"{a['sensitivity']['leave_one_out_min']:+.4f}"),('Leave-one-out maximum',f"{a['sensitivity']['leave_one_out_max']:+.4f}"),('Maximum absolute shift',f"{a['sensitivity']['max_absolute_shift']:.4f}"),('Positive / zero / negative',' / '.join(str(a['sensitivity']['sign_counts'][k]) for k in ('positive','zero','negative')))]),
+      ('Influence / cluster weighting',[('Leave-one-out minimum',f"{b['sensitivity']['leave_one_out_min']:+.4f}"),('Leave-one-out maximum',f"{b['sensitivity']['leave_one_out_max']:+.4f}"),('Maximum absolute shift',f"{b['sensitivity']['max_absolute_shift']:.4f}"),('Positive / zero / negative',' / '.join(str(b['sensitivity']['sign_counts'][k]) for k in ('positive','zero','negative')))])],
       'Actual paired bootstrap calculations / no model-performance or statistical certification claim')
 if __name__=='__main__':main()

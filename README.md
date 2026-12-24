@@ -68,3 +68,5 @@ The source code, tests and MIT license are publicly available in this repository
 ### Analysis extension
 
 The sensitivity object reports the min/max point estimate after excluding each independent resampling unit in turn. This is a descriptive influence analysis, not a confidence interval.
+
+The sensitivity report now counts positive, zero and negative leave-one-unit-out estimates and reports their maximum absolute shift from the full estimate. These descriptive diagnostics are not significance tests; exact floating-point signs are reported.

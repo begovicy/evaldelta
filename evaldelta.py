@@ -93,7 +93,9 @@ def evaluate(rows, samples=10000, seed=42, confidence=0.95, *, clustered=False, 
     total=math.fsum(v for v,_ in parts)
     size=sum(n for _,n in parts)
     loo=[(total-v)/(size-n) for v,n in parts]
-    sensitivity={"units":len(parts),"leave_one_out_min":min(loo),"leave_one_out_max":max(loo)}
+    sensitivity={"units":len(parts),"leave_one_out_min":min(loo),"leave_one_out_max":max(loo),
+                 "sign_counts":{"positive":sum(v>0 for v in loo),"zero":sum(v==0 for v in loo),"negative":sum(v<0 for v in loo)},
+                 "max_absolute_shift":max(abs(v-mean_delta) for v in loo)}
     canonical=json.dumps(data,ensure_ascii=True,separators=(",",":"),allow_nan=False)
     warnings=[]
     if len(units)<30:
